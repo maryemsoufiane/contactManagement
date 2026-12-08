@@ -100,6 +100,34 @@ The goal is to **understand every step**.
 
 More technologies will be added progressively as the project evolves.
 
+## ▶️ Getting Started
+
+Prerequisite: the [.NET 10 SDK](https://dotnet.microsoft.com/download).
+
+```bash
+git clone https://github.com/maryemsoufiane/contactManagement.git
+cd contactManagement/ContactManagement.Api
+dotnet run
+```
+
+The API listens on `http://localhost:5094`. In development, Swagger UI is available at `http://localhost:5094/swagger`.
+
+## 🔗 API Endpoints
+
+Base path: `/api/Contacts`
+
+| Method | Path | Description |
+|---|---|---|
+| `GET` | `/api/Contacts` | List contacts |
+| `GET` | `/api/Contacts/{id}` | Get a contact by id |
+| `POST` | `/api/Contacts` | Create a contact |
+| `PUT` | `/api/Contacts/{id}` | Update a contact |
+| `DELETE` | `/api/Contacts/{id}` | Delete a contact |
+
+A contact has an `id`, `firstName`, `lastName`, `email`, `phoneNumber` and a `createdAt` timestamp.
+
+There is no database yet: contacts are kept in an in-memory list inside the controller. Persistence with Entity Framework Core and PostgreSQL is part of Level 2 above.
+
 ## 🚧 Project Status
 
 This project is intentionally being developed **step by step**.
